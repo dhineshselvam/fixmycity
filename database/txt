@@ -1,0 +1,93 @@
+INSERT INTO issue_categories (name, priority_level, department_id, color_code) VALUES
+-- Road Damage (High Priority - Red)
+('Potholes', 'high', 1, '#FF0000'),
+('Road Cracks', 'medium', 1, '#FFA500'),
+('Broken Road', 'high', 1, '#FF0000'),
+('Road Construction Issues', 'medium', 1, '#FFA500'),
+('Damaged Sidewalk', 'medium', 1, '#FFA500'),
+('Road Flooding', 'high', 1, '#FF0000'),
+
+-- Waste Management (Low to Medium Priority - Yellow/Orange)
+('Garbage Overflow', 'medium', 2, '#FFA500'),
+('Uncollected Waste', 'medium', 2, '#FFA500'),
+('Illegal Dumping', 'medium', 2, '#FFA500'),
+('Broken Garbage Bin', 'low', 2, '#ffcc00'),
+('Littering', 'low', 2, '#ffcc00'),
+('Waste Collection Delay', 'medium', 2, '#FFA500'),
+
+-- Electricity Issues (Medium to High Priority)
+('Power Outage', 'high', 5, '#FF0000'),
+('Streetlight Not Working', 'medium', 5, '#FFA500'),
+('Damaged Power Lines', 'high', 5, '#FF0000'),
+('Transformer Issues', 'high', 5, '#FF0000'),
+('Electrical Hazards', 'high', 5, '#FF0000'),
+('Flickering Streetlights', 'low', 5, '#ffcc00'),
+
+-- Drainage Problems (Medium to High Priority)
+('Blocked Drain', 'medium', 6, '#FFA500'),
+('Sewage Overflow', 'high', 6, '#FF0000'),
+('Water Logging', 'high', 6, '#FF0000'),
+('Manholes Issues', 'medium', 6, '#FFA500'),
+('Drainage Construction Problems', 'medium', 6, '#FFA500'),
+('Stagnant Water', 'medium', 6, '#FFA500'),
+
+-- Road Safety (High Priority)
+('Traffic Signal Malfunction', 'high', 3, '#FF0000'),
+('Missing Road Signs', 'medium', 3, '#FFA500'),
+('Dangerous Road Conditions', 'high', 3, '#FF0000'),
+('Speed Breaker Issues', 'medium', 3, '#FFA500'),
+('Pedestrian Safety Issues', 'medium', 3, '#FFA500'),
+('Road Marking Issues', 'medium', 3, '#FFA500'),
+
+-- Public Transport (Medium Priority)
+('Bus Stop Issues', 'medium', 3, '#FFA500'),
+('Public Transport Delays', 'medium', 3, '#FFA500'),
+('Vehicle Breakdown', 'medium', 3, '#FFA500'),
+('Transit Infrastructure Problems', 'medium', 3, '#FFA500'),
+('Accessibility Issues', 'medium', 3, '#FFA500'),
+
+-- Environmental Issues (Medium Priority)
+('Air Pollution', 'medium', 9, '#FFA500'),
+('Noise Pollution', 'medium', 9, '#FFA500'),
+('Water Pollution', 'high', 9, '#FF0000'),
+('Tree Cutting Issues', 'medium', 9, '#FFA500'),
+('Environmental Violations', 'medium', 9, '#FFA500'),
+('Pest Control Issues', 'low', 9, '#ffcc00'),
+
+-- Public Safety (High Priority)
+('Criminal Activity', 'high', 7, '#FF0000'),
+('Public Disturbance', 'medium', 7, '#FFA500'),
+('Unsafe Areas', 'high', 7, '#FF0000'),
+('Security Concerns', 'medium', 7, '#FFA500'),
+('Emergency Response Issues', 'high', 7, '#FF0000'),
+('Traffic Violations', 'medium', 7, '#FFA500'),
+
+-- Health / Sanitation (Medium to High Priority)
+('Public Toilet Issues', 'medium', 8, '#FFA500'),
+('Health Hazards', 'high', 8, '#FF0000'),
+('Sanitation Problems', 'medium', 8, '#FFA500'),
+('Medical Emergency Access', 'high', 8, '#FF0000'),
+('Food Safety Issues', 'medium', 8, '#FFA500'),
+('Public Health Violations', 'medium', 8, '#FFA500'),
+
+-- Parks / Public Amenities (Low to Medium Priority)
+('Park Maintenance', 'low', 4, '#ffcc00'),
+('Playground Issues', 'medium', 4, '#FFA500'),
+('Public Bench Problems', 'low', 4, '#ffcc00'),
+('Garden/Landscaping Issues', 'low', 4, '#ffcc00'),
+('Sports Facility Problems', 'medium', 4, '#FFA500'),
+('Public Amenity Damage', 'medium', 4, '#FFA500'),
+
+-- Water Supply Issues (High Priority)
+('No Water Supply', 'high', 6, '#FF0000'),
+('Low Water Pressure', 'medium', 6, '#FFA500'),
+('Water Quality Issues', 'high', 6, '#FF0000'),
+('Water Leakage', 'medium', 6, '#FFA500'),
+('Broken Water Pipe', 'high', 6, '#FF0000'),
+
+-- Other/Miscellaneous (Variable Priority)
+('Building Violations', 'medium', 10, '#FFA500'),
+('Noise Complaints', 'low', 10, '#ffcc00'),
+('Public Property Damage', 'medium', 10, '#FFA500'),
+('Civic Service Issues', 'medium', 10, '#FFA500'),
+('Other Issues', 'low', 10, '#ffcc00');
